@@ -3,13 +3,13 @@
 Mentions of freelance services across HN + Reddit + Google Trends,
 accumulated automatically 4×/day by GitHub Actions.
 
-Last update: **2026-12-03**
+Last update: **2026-12-04**
 
 | # | Service | Mentions |
 |---|---------|----------|
-| 1 | Python | 358 |
-| 2 | Website | 169 |
-| 3 | Automation | 57 |
+| 1 | Python | 366 |
+| 2 | Website | 171 |
+| 3 | Automation | 58 |
 | 4 | Scraping | 53 |
 | 5 | Dashboard | 53 |
 | 6 | Excel | 4 |
