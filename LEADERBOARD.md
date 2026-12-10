@@ -7,9 +7,9 @@ Last update: **2026-12-10**
 
 | # | Service | Mentions |
 |---|---------|----------|
-| 1 | Python | 449 |
-| 2 | Website | 197 |
-| 3 | Automation | 68 |
+| 1 | Python | 458 |
+| 2 | Website | 200 |
+| 3 | Automation | 69 |
 | 4 | Scraping | 53 |
 | 5 | Dashboard | 53 |
 | 6 | Excel | 4 |
